@@ -1,0 +1,25 @@
+{
+  "name": "Portal MUBARAK",
+  "short_name": "Portal MUBARAK",
+  "description": "Portal Akademik, Absensi, Prestasi & Keuangan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F6E56",
+  "theme_color": "#0F6E56",
+  "icons": [
+    {
+      "src": "https://wsrv.nl/?url=https://fudhail.id/uploads/galleries/2371796/173bd2625c407ac3683457ecb435884e.png&w=192&h=192&fit=contain&bg=ffffff&output=png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://wsrv.nl/?url=https://fudhail.id/uploads/galleries/2371796/173bd2625c407ac3683457ecb435884e.png&w=512&h=512&fit=contain&bg=ffffff&output=png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
