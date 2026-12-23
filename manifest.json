@@ -1,25 +1,25 @@
 {
   "name": "Portal MUBARAK",
   "short_name": "Portal MUBARAK",
-  "description": "Portal Akademik, Absensi, Prestasi & Keuangan",
+  "description": "Portal Absensi, Tahfizh, Rapor & Keuangan",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0F6E56",
+  "background_color": "#ffffff",
   "theme_color": "#0F6E56",
   "icons": [
     {
-      "src": "https://wsrv.nl/?url=https://fudhail.id/uploads/galleries/2371796/2e79d390f6ec018afaad7f8f0ea45b5a.png&w=192&h=192&fit=contain&bg=ffffff&output=png",
+      "src": "https://wsrv.nl/?url=https://fudhail.id/uploads/galleries/2371796/2e79d390f6ec018afaad7f8f0ea45b5a.png&w=192&h=192&fit=contain&bg=ffffff&cbg=ffffff&output=png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "https://wsrv.nl/?url=https://fudhail.id/uploads/galleries/2371796/2e79d390f6ec018afaad7f8f0ea45b5a.png&w=512&h=512&fit=contain&bg=ffffff&output=png",
+      "src": "https://wsrv.nl/?url=https://fudhail.id/uploads/galleries/2371796/2e79d390f6ec018afaad7f8f0ea45b5a.png&w=512&h=512&fit=contain&bg=ffffff&cbg=ffffff&output=png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
